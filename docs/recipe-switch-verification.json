@@ -1,0 +1,9 @@
+{
+  "checks": [
+    "Physical click switches freely between all three recipes",
+    "Each recipe retains independent selected herbs",
+    "Clicking current recipe does not reset it",
+    "Recipe tabs remain visible during scrolling"
+  ],
+  "method": "Real browser navigation with scripted pinch input for ingredient picking"
+}

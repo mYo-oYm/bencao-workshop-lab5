@@ -1,0 +1,28 @@
+{
+  "source": "Teachable Machine official image training website",
+  "sourceUrl": "https://teachablemachine.withgoogle.com/train/image",
+  "releaseId": "official-20261203-e73ed69f",
+  "exportedOn": "2026-12-03",
+  "modelTimeStamp": "2026-12-04T03:42:08.143Z",
+  "observedTrainingStatus": "Model Trained",
+  "labels": [
+    "pinch",
+    "fist",
+    "pour",
+    "roll",
+    "palm"
+  ],
+  "sampleCounts": {
+    "pinch": 494,
+    "fist": 415,
+    "pour": 231,
+    "roll": 214,
+    "palm": 205
+  },
+  "totalSamples": 1559,
+  "weightsSha256": "e73ed69f78d0e08b7572d580dc679abdf4aed1347f9c332a065e956e4d0768fd",
+  "exportSha256": "9095e38f6ea5806d46e6b1b744c962be5d2f48fb16e4cdfd06fe0dc818c9958f",
+  "filesAreOriginalOfficialExport": true,
+  "validation": "Runtime verification only; independent human gesture accuracy not evaluated.",
+  "idleHandling": "No idle class in this release. No-hand detection and uncertainty pause input."
+}

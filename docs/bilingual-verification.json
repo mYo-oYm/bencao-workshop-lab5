@@ -1,0 +1,12 @@
+{
+  "checks": [
+    "English landing and every craft stage",
+    "Chinese/English switching retains picked herbs and active recipe",
+    "Camera canvas stays connected during language changes",
+    "Recipe drafts survive language changes",
+    "Language preference survives reload",
+    "English layouts fit widths 320,390,768,1440",
+    "Runtime gesture feedback is translated"
+  ],
+  "method": "Real browser with scripted gesture scores and hand trajectories; per-stage fixtures for translation coverage"
+}

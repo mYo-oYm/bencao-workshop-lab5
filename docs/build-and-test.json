@@ -1,0 +1,56 @@
+{
+  "started": "2026-12-04T05:37:22.782Z",
+  "completed": "2026-12-04T05:39:14.081Z",
+  "scope": "Automated controls and production runtime; human gesture accuracy requires user testing.",
+  "results": [
+    {
+      "name": "gesture-only-release",
+      "status": "passed",
+      "exitCode": 0,
+      "seconds": 7,
+      "log": "docs/build-test-logs/gesture-only-release.log"
+    },
+    {
+      "name": "pinch-flow",
+      "status": "passed",
+      "exitCode": 0,
+      "seconds": 26,
+      "log": "docs/build-test-logs/pinch-flow.log"
+    },
+    {
+      "name": "full-water-recovery",
+      "status": "passed",
+      "exitCode": 0,
+      "seconds": 35,
+      "log": "docs/build-test-logs/full-water-recovery.log"
+    },
+    {
+      "name": "paper-fold",
+      "status": "passed",
+      "exitCode": 0,
+      "seconds": 8,
+      "log": "docs/build-test-logs/paper-fold.log"
+    },
+    {
+      "name": "recipe-switch",
+      "status": "passed",
+      "exitCode": 0,
+      "seconds": 7,
+      "log": "docs/build-test-logs/recipe-switch.log"
+    },
+    {
+      "name": "bilingual",
+      "status": "passed",
+      "exitCode": 0,
+      "seconds": 9,
+      "log": "docs/build-test-logs/bilingual.log"
+    },
+    {
+      "name": "gesture-only",
+      "status": "passed",
+      "exitCode": 0,
+      "seconds": 111,
+      "log": "docs/build-test-logs/gesture-only.log"
+    }
+  ]
+}

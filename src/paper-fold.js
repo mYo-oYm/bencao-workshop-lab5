@@ -1,0 +1,7 @@
+const animations=new WeakMap();
+export function stopFoldAnimation(el){if(el)animations.set(el,{});}
+const clamp=v=>Math.max(0,Math.min(1,v));
+export function foldProgress(start,point,centre){const dx=centre.x-start.x,dy=centre.y-start.y,len=dx*dx+dy*dy;return len?clamp(((point.x-start.x)*dx+(point.y-start.y)*dy)/len):0;}
+export function paintFold(el,progress){if(!el)return;const p=clamp(progress),a=Math.cos(Math.PI*p),i=Number(el.dataset.paperCorner),hinge=[280,245,420,355][i];el.setAttribute('transform',i%2?`translate(0 ${hinge}) scale(1 ${a}) translate(0 ${-hinge})`:`translate(${hinge} 0) scale(${a} 1) translate(${-hinge} 0)`);el.style.filter=`brightness(${1-Math.sin(Math.PI*p)*.17})`;el.dataset.progress=String(p);for(const detail of el.querySelectorAll('.paper-grip,text'))detail.style.opacity=String(Math.max(0,1-p*4));}
+export function animateFold(el,from,to,done=()=>{}){if(!el){done();return;}const token={};animations.set(el,token);const duration=matchMedia('(prefers-reduced-motion: reduce)').matches?100:280,start=performance.now();const step=now=>{if(!el.isConnected||animations.get(el)!==token)return;const t=clamp((now-start)/duration),ease=1-(1-t)**3;paintFold(el,from+(to-from)*ease);if(t<1)requestAnimationFrame(step);else done();};requestAnimationFrame(step);}
+export function paperCentre(el){const svg=el.ownerSVGElement,m=svg.getScreenCTM();return new DOMPoint(350,300).matrixTransform(m);}

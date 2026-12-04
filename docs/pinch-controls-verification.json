@@ -1,0 +1,12 @@
+{
+  "checks": [
+    "Instruction explicitly explains palm movement, pinch hold and finger opening",
+    "Eight herbs selected without removing/reacquiring the hand",
+    "Classifier intentionally stays pinch while geometric finger opening rearms selection",
+    "Full pointer reach using only central 32% x 40% palm area",
+    "Held pinch does not select twice",
+    "Next-step physical click and pinch both enter grinding",
+    "Craft stages hide cursor during classifier uncertainty"
+  ],
+  "method": "Scripted landmark and gesture-score streams verify controls; human recognition accuracy not evaluated."
+}

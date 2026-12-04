@@ -1,0 +1,10 @@
+{
+  "checks": [
+    "Fill to 100 using pouring gesture",
+    "Recover into green band with jittering palm movement",
+    "Fill again and drain excess with recovery control",
+    "Soaking completes and next step enters cooking"
+  ],
+  "method": "Scripted gesture scores and landmarks in the real game controller; not a human recognition accuracy test",
+  "errors": []
+}

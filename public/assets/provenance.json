@@ -1,0 +1,47 @@
+{
+  "川芎": {
+    "file": "GA0000185a00.webp",
+    "source": "https://www.cmherbarium.gov.hk/#/product_detail/medicine/medicine/1/GA0000185a00",
+    "kind": "model-render"
+  },
+  "桔梗": {
+    "file": "GA0000396a00.webp",
+    "source": "https://www.cmherbarium.gov.hk/#/product_detail/medicine/medicine/1/GA0000396a00",
+    "kind": "model-render"
+  },
+  "陳皮": {
+    "file": "GA0000748a00.webp",
+    "source": "https://www.cmherbarium.gov.hk/#/product_detail/medicine/medicine/1/GA0000748a00",
+    "kind": "model-render"
+  },
+  "酸棗仁": {
+    "file": "GA0003491a00.webp",
+    "source": "https://www.cmherbarium.gov.hk/#/product_detail/medicine/medicine/1/GA0003491a00",
+    "kind": "model-render"
+  },
+  "知母": {
+    "file": "GA0000227a00.webp",
+    "source": "https://www.cmherbarium.gov.hk/#/product_detail/medicine/medicine/1/GA0000227a00",
+    "kind": "source-photo-cutout"
+  },
+  "甘草": {
+    "file": "GA0000366a00.webp",
+    "source": "https://www.cmherbarium.gov.hk/#/product_detail/medicine/medicine/1/GA0000366a00",
+    "kind": "source-photo-cutout"
+  },
+  "連翹": {
+    "file": "GA0000684a00.webp",
+    "source": "https://www.cmherbarium.gov.hk/#/product_detail/medicine/medicine/1/GA0000684a00",
+    "kind": "source-photo-cutout"
+  },
+  "枸杞子": {
+    "file": "GA0000733a00.webp",
+    "source": "https://www.cmherbarium.gov.hk/#/product_detail/medicine/medicine/1/GA0000733a00",
+    "kind": "source-photo-cutout"
+  },
+  "菊花": {
+    "file": "GA0000736a00.webp",
+    "source": "https://www.cmherbarium.gov.hk/#/product_detail/medicine/medicine/1/GA0000736a00",
+    "kind": "source-photo-cutout"
+  }
+}

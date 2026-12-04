@@ -1,0 +1,11 @@
+{
+  "checks": [
+    "Webcam pinch and movement fold a paper flap",
+    "Mouse pointer drag folds next flap",
+    "Outward/incomplete drag springs back without counting",
+    "Existing pinch-dwell buttons remain usable",
+    "All four folds enable sealing and transition to storage"
+  ],
+  "method": "Packaging-stage fixture with scripted hand landmarks and latest-model label scores; real browser pointer drag. Does not measure human recognition accuracy.",
+  "errors": []
+}

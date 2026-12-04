@@ -1,0 +1,23 @@
+{
+  "releaseId": "official-20261203-e73ed69f",
+  "weightsSha256": "e73ed69f78d0e08b7572d580dc679abdf4aed1347f9c332a065e956e4d0768fd",
+  "checks": [
+    "Production camera consent before play",
+    "Actual official five-class model and landmark camera pipeline runs",
+    "Only the latest gesture classification model requested",
+    "No training/model UI; crafting gestures with navigation and paper-drag exceptions",
+    "Five persistent gesture reminders",
+    "Camera closes on exit",
+    "320\u20131440px widths fit",
+    "No missing assets or browser errors"
+  ],
+  "scope": "Public hand-image synthetic webcam verifies runtime; human gesture accuracy not evaluated.",
+  "errors": [],
+  "missing": [],
+  "baseUrl": "https://vcm-55922.vm.duke.edu",
+  "verifiedAt": "2026-12-04T02:45:46.323313-05:00",
+  "httpRedirect": 308,
+  "httpsStatus": 200,
+  "moduleMime": "application/javascript",
+  "bilingualLandingVerified": true
+}

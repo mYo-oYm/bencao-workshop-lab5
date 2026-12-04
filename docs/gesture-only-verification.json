@@ -1,0 +1,22 @@
+{
+  "checks": [
+    "No camera permission request before consent",
+    "No game before camera readiness",
+    "Crafting uses gestures; physical herb picking is blocked; navigation also accepts clicks",
+    "Target-specific pinch dwell and release",
+    "Static fist does not grind",
+    "Pestle follows vertical fist motion without a cursor",
+    "Pouring displays a tilted vessel and water stream without a cursor",
+    "Rolling hands and pills replace the cursor",
+    "Relative palm controls complete water and fire stages",
+    "Soup route through packaging and storage",
+    "Pill route through packaging and storage",
+    "Persistent inventory",
+    "Five constant gesture reminders",
+    "No model/training UI; gesture reminders remain visible",
+    "Permission-denial recovery and camera shutdown",
+    "320–1440px widths fit"
+  ],
+  "method": "Scripted pose scores and hand trajectories enter the actual session/controller; camera stream is synthetic. This verifies game control, not human recognition accuracy.",
+  "errors": []
+}
